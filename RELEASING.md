@@ -5,7 +5,7 @@ cldfbench download cldfbench_carneiro6.py
 ```
 
 ```shell
-cldfbench makecldf cldfbench_carneiro6.py --with-cldfreadme --glottolog-version v5.2
+cldfbench makecldf cldfbench_carneiro6.py --with-cldfreadme --glottolog-version v5.4
 pytest
 ```
 

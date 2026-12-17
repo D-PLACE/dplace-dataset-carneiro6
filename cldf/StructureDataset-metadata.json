@@ -14,13 +14,13 @@
         {
             "rdf:about": "https://github.com/d-place/dplace-dataset-carneiro6",
             "rdf:type": "prov:Entity",
-            "dc:created": "v1.0",
+            "dc:created": "v1.0.1",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.2",
+            "dc:created": "v5.4",
             "dc:title": "Glottolog"
         }
     ],

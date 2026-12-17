@@ -1,3 +1,26 @@
 [build-system]
 requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "cldfbench_carneiro6"
+license-files = ["LICENSE"]
+dependencies = [
+    "cldfbench[glottolog]",
+    "pydplace>=4.0.0",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pytest-cldf"]
+
+[project.entry-points."cldfbench.dataset"]
+carneiro6 = "cldfbench_carneiro6:Dataset"
+
+[tool.setuptools]
+py-modules = ["cldfbench_carneiro6"]
+include-package-data = true
+
+[tool.pytest.ini_options]
+testpaths = ["test.py"]
+addopts = "--cldf-metadata=cldf/StructureDataset-metadata.json"
